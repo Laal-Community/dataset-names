@@ -1,34 +1,500 @@
 [
   {
-    "id": "PRJ-009",
-    "name": "داده‌های آموزشی",
-    "category": "آموزش",
-    "description": "نمونه رکورد برای آزمایش فیلتر و خروجی",
-    "status": "فعال",
-    "updatedAt": "2026-10-29"
+    "id": "nm-0051",
+    "dari": "ببرک",
+    "pashto": "ببرک",
+    "latin": "Babrak",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q63827",
+      "Q82285874"
+    ]
   },
   {
-    "id": "PRJ-010",
-    "name": "کتابخانه کدهای نمونه",
-    "category": "فناوری",
-    "description": "قطعه‌کدهای کوچک برای تمرین برنامه‌نویسی",
-    "status": "فعال",
-    "updatedAt": "2026-10-25"
+    "id": "nm-0052",
+    "dari": "بختیار",
+    "pashto": "بختیار",
+    "latin": "Bakhtiyar",
+    "latinVariants": [
+      "Bakhtiar"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q110028988",
+      "Q2698200"
+    ]
   },
   {
-    "id": "PRJ-011",
-    "name": "فهرست پروژه‌های اجتماعی",
-    "category": "داده‌های عمومی",
-    "description": "اطلاعات آزمایشی پروژه‌های اجتماعی",
-    "status": "در حال توسعه",
-    "updatedAt": "2026-10-21"
+    "id": "nm-0053",
+    "dari": "برادر",
+    "pashto": "برادر",
+    "latin": "Baradar",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q317219"
+    ]
   },
   {
-    "id": "PRJ-012",
-    "name": "آرشیف داستان‌ها",
-    "category": "فرهنگ",
-    "description": "نمونه داده برای نمایش متن و دسته‌بندی",
-    "status": "پیش‌نویس",
-    "updatedAt": "2026-10-18"
+    "id": "nm-0054",
+    "dari": "برمک",
+    "pashto": "برمک",
+    "latin": "Barmak",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q17173496",
+      "Q3306440",
+      "Q8215518"
+    ]
+  },
+  {
+    "id": "nm-0055",
+    "dari": "برمکی",
+    "pashto": "برمکي",
+    "latin": "Barmaki",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q465866"
+    ]
+  },
+  {
+    "id": "nm-0056",
+    "dari": "برهان‌الدین",
+    "pashto": "برهان‌الدين",
+    "latin": "Burhanuddin",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q188667"
+    ]
+  },
+  {
+    "id": "nm-0057",
+    "dari": "بسم‌الله",
+    "pashto": "بسم‌الله",
+    "latin": "Bismillah",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q125775071",
+      "Q47782443",
+      "Q866594"
+    ]
+  },
+  {
+    "id": "nm-0058",
+    "dari": "بشردوست",
+    "pashto": "بشردوست",
+    "latin": "Bashardost",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q203903"
+    ]
+  },
+  {
+    "id": "nm-0059",
+    "dari": "بشیر",
+    "pashto": "بشیر",
+    "latin": "Bashir",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 6,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q1528460",
+      "Q2377782",
+      "Q2886765"
+    ]
+  },
+  {
+    "id": "nm-0060",
+    "dari": "بلخی",
+    "pashto": "بلخي",
+    "latin": "Balkhi",
+    "latinVariants": [
+      "Al-Balkhi"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 8,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q10859548",
+      "Q1981588",
+      "Q2640265"
+    ]
+  },
+  {
+    "id": "nm-0061",
+    "dari": "بلوچ",
+    "pashto": "بلوڅ",
+    "latin": "Baloch",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q23771944"
+    ]
+  },
+  {
+    "id": "nm-0062",
+    "dari": "بهادرزاده",
+    "pashto": "بهادرزاده",
+    "latin": "Bahadurzada",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q2708944"
+    ]
+  },
+  {
+    "id": "nm-0063",
+    "dari": "بهزاد",
+    "pashto": "بهزاد",
+    "latin": "Behzad",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q25938142"
+    ]
+  },
+  {
+    "id": "nm-0064",
+    "dari": "بیات",
+    "pashto": "بیات",
+    "latin": "Bayat",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q1300958"
+    ]
+  },
+  {
+    "id": "nm-0065",
+    "dari": "بیگم",
+    "pashto": "بیگم",
+    "latin": "Begum",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q19288474"
+    ]
+  },
+  {
+    "id": "nm-0066",
+    "dari": "بیلتون",
+    "pashto": "بیلتون",
+    "latin": "Beltoon",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q4884787"
+    ]
+  },
+  {
+    "id": "nm-0067",
+    "dari": "بینوا",
+    "pashto": "بېنوا",
+    "latin": "Benawa",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q2473341"
+    ]
+  },
+  {
+    "id": "nm-0068",
+    "dari": "پاچا",
+    "pashto": "پاچا",
+    "latin": "Pacha",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q3371568",
+      "Q7121957"
+    ]
+  },
+  {
+    "id": "nm-0069",
+    "dari": "پارسا",
+    "pashto": "پارسا",
+    "latin": "Parsa",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q337491"
+    ]
+  },
+  {
+    "id": "nm-0070",
+    "dari": "پدرام",
+    "pashto": "پدرام",
+    "latin": "Pedram",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q4665511"
+    ]
+  },
+  {
+    "id": "nm-0071",
+    "dari": "پژواک",
+    "pashto": "پژواک",
+    "latin": "Pazhwak",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q317411",
+      "Q533318"
+    ]
+  },
+  {
+    "id": "nm-0072",
+    "dari": "پشتون",
+    "pashto": "پښتون",
+    "latin": "Pashtoon",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q6399558"
+    ]
+  },
+  {
+    "id": "nm-0073",
+    "dari": "پنجشیری",
+    "pashto": "پنجشېري",
+    "latin": "Panjshiri",
+    "latinVariants": [
+      "Panjsheri"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q4837316",
+      "Q5557569"
+    ]
+  },
+  {
+    "id": "nm-0074",
+    "dari": "پوپلزی",
+    "pashto": "پوپلزی",
+    "latin": "Popalzay",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q20972445"
+    ]
+  },
+  {
+    "id": "nm-0075",
+    "dari": "پهلوان",
+    "pashto": "پهلوان",
+    "latin": "Pahlawan",
+    "latinVariants": [
+      "Pahalwan"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 4,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q108803692",
+      "Q110192101",
+      "Q31069505"
+    ]
   }
 ]

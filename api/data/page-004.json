@@ -1,0 +1,511 @@
+[
+  {
+    "id": "nm-0076",
+    "dari": "تابان",
+    "pashto": "تابان",
+    "latin": "Taban",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "female",
+    "genderFa": "دخترانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q107574561",
+      "Q109243187"
+    ]
+  },
+  {
+    "id": "nm-0077",
+    "dari": "ترابی",
+    "pashto": "ترابي",
+    "latin": "Turabi",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q108683426"
+    ]
+  },
+  {
+    "id": "nm-0078",
+    "dari": "ترهکی",
+    "pashto": "ترهکی",
+    "latin": "Taraki",
+    "latinVariants": [
+      "Tarakai"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q21623048",
+      "Q58919922"
+    ]
+  },
+  {
+    "id": "nm-0079",
+    "dari": "تمنا",
+    "pashto": "تمنا",
+    "latin": "Tamanna",
+    "latinVariants": [
+      "Tamana"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q115649903",
+      "Q18354758",
+      "Q5938633"
+    ]
+  },
+  {
+    "id": "nm-0080",
+    "dari": "تنی",
+    "pashto": "تڼی",
+    "latin": "Tanai",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q288264"
+    ]
+  },
+  {
+    "id": "nm-0081",
+    "dari": "توخی",
+    "pashto": "توخۍ",
+    "latin": "Tokhi",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q3918412"
+    ]
+  },
+  {
+    "id": "nm-0082",
+    "dari": "ثابت",
+    "pashto": "ثابت",
+    "latin": "Sabet",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q4665425"
+    ]
+  },
+  {
+    "id": "nm-0083",
+    "dari": "ثریا",
+    "pashto": "ثريا",
+    "latin": "Suraya",
+    "latinVariants": [
+      "Soraya"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "female",
+    "genderFa": "دخترانه",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q17542847",
+      "Q2976698",
+      "Q30070444"
+    ]
+  },
+  {
+    "id": "nm-0084",
+    "dari": "جان",
+    "pashto": "جان",
+    "latin": "Jan",
+    "latinVariants": [
+      "Djan"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 7,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q109637815",
+      "Q2238003",
+      "Q4665753"
+    ]
+  },
+  {
+    "id": "nm-0085",
+    "dari": "جلال",
+    "pashto": "جلال",
+    "latin": "Jalal",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q108528906",
+      "Q108761945",
+      "Q6784840"
+    ]
+  },
+  {
+    "id": "nm-0086",
+    "dari": "جلال‌الدین",
+    "pashto": "جلال‌الدين",
+    "latin": "Jalaluddin",
+    "latinVariants": [
+      "Djelaludin"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q1232144",
+      "Q186013"
+    ]
+  },
+  {
+    "id": "nm-0087",
+    "dari": "جلالی",
+    "pashto": "جلالي",
+    "latin": "Jalali",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q108872917"
+    ]
+  },
+  {
+    "id": "nm-0088",
+    "dari": "جلیل",
+    "pashto": "جليل",
+    "latin": "Jalil",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q380167",
+      "Q59479025"
+    ]
+  },
+  {
+    "id": "nm-0089",
+    "dari": "جمال",
+    "pashto": "جمال",
+    "latin": "Jamal",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q4796336",
+      "Q9634489"
+    ]
+  },
+  {
+    "id": "nm-0090",
+    "dari": "جمیل",
+    "pashto": "جميل",
+    "latin": "Jamil",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q6147737"
+    ]
+  },
+  {
+    "id": "nm-0091",
+    "dari": "جواد",
+    "pashto": "جواد",
+    "latin": "Jawad",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q108529011",
+      "Q1683017"
+    ]
+  },
+  {
+    "id": "nm-0092",
+    "dari": "جویا",
+    "pashto": "جويا",
+    "latin": "Joya",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q111103206",
+      "Q253378"
+    ]
+  },
+  {
+    "id": "nm-0093",
+    "dari": "جوینده",
+    "pashto": "جوينده",
+    "latin": "Joyenda",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q22278460"
+    ]
+  },
+  {
+    "id": "nm-0094",
+    "dari": "جهانداد",
+    "pashto": "جهانداد",
+    "latin": "Jehandad",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q64684034"
+    ]
+  },
+  {
+    "id": "nm-0095",
+    "dari": "جهانی",
+    "pashto": "جهاني",
+    "latin": "Jahani",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q1240671",
+      "Q2214724",
+      "Q4054524"
+    ]
+  },
+  {
+    "id": "nm-0096",
+    "dari": "چمکنی",
+    "pashto": "څمکنی",
+    "latin": "Chamkani",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q187823"
+    ]
+  },
+  {
+    "id": "nm-0097",
+    "dari": "حامد",
+    "pashto": "حامد",
+    "latin": "Hamed",
+    "latinVariants": [
+      "Hamid"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q108466183",
+      "Q43944",
+      "Q4665719"
+    ]
+  },
+  {
+    "id": "nm-0098",
+    "dari": "حبیب",
+    "pashto": "حبيب",
+    "latin": "Habib",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q1566849",
+      "Q1566852"
+    ]
+  },
+  {
+    "id": "nm-0099",
+    "dari": "حبیب‌الله",
+    "pashto": "حبيب‌الله",
+    "latin": "Habibullah",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 5,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q25657061",
+      "Q334869",
+      "Q473247"
+    ]
+  },
+  {
+    "id": "nm-0100",
+    "dari": "حبیبه",
+    "pashto": "حبيبه",
+    "latin": "Habiba",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "female",
+    "genderFa": "دخترانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q460159"
+    ]
+  }
+]

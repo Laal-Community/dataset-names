@@ -1,0 +1,162 @@
+[
+  {
+    "id": "nm-0376",
+    "dari": "هویدا",
+    "pashto": "هويدا",
+    "latin": "Howaida",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q140579"
+    ]
+  },
+  {
+    "id": "nm-0377",
+    "dari": "یاری",
+    "pashto": "ياري",
+    "latin": "Yari",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q4116632"
+    ]
+  },
+  {
+    "id": "nm-0378",
+    "dari": "یاسینی",
+    "pashto": "ياسيني",
+    "latin": "Yasini",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q6874777"
+    ]
+  },
+  {
+    "id": "nm-0379",
+    "dari": "یعقوب",
+    "pashto": "يعقوب",
+    "latin": "Yaqub",
+    "latinVariants": [
+      "Yaqoob"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q24572400",
+      "Q613704"
+    ]
+  },
+  {
+    "id": "nm-0380",
+    "dari": "یکتا",
+    "pashto": "يکتا",
+    "latin": "Yaqta",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q317743"
+    ]
+  },
+  {
+    "id": "nm-0381",
+    "dari": "یلدا",
+    "pashto": "يلدا",
+    "latin": "Yalda",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "female",
+    "genderFa": "دخترانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q115098304",
+      "Q8047312"
+    ]
+  },
+  {
+    "id": "nm-0382",
+    "dari": "یوسف",
+    "pashto": "يوسف",
+    "latin": "Yusuf",
+    "latinVariants": [
+      "Yousef"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 5,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q112082529",
+      "Q1397264",
+      "Q4116947"
+    ]
+  },
+  {
+    "id": "nm-0383",
+    "dari": "یوسفی",
+    "pashto": "يوسفي",
+    "latin": "Yousufi",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q26262342"
+    ]
+  }
+]

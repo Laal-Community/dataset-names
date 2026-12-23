@@ -1,24 +1,76 @@
 {
-  "id": "project-name",
-  "title": "نمونه مجموعه‌داده",
-  "description": "داده‌های ساختگی برای نمایش و آزمایش قالب عمومی دیتاست.",
-  "updatedAt": "2026-12-10",
-  "sourceNote": "اطلاعات نمایشی و آزمایشی؛ برای استفاده واقعی با داده‌های پروژه جایگزین شود.",
-  "count": 12,
-  "recordsKey": "records",
-  "pageSize": 4,
+  "id": "names",
+  "title": "نام‌های اشخاص",
+  "description": "یک API عمومی و رایگان از نام‌های اشخاص با نوشتن دری، پشتو و لاتین، همراه با نوع نام، جنس، شکل‌های دیگر لاتین و منبع هر مورد",
+  "updatedAt": "2026-12-23",
+  "sourceNote": "Personal names (v0.1) aligned from the English, Persian (fa) and Pashto (ps) labels of Afghan people on Wikidata (citizens of Afghanistan and its former states, or born in Afghanistan). A name part is kept only when its Pashto spelling is attested in at least one Pashto label and its Latin spelling passes a consonant check. Wikidata is CC0. Dari spellings follow Wikidata's Persian labels with Persian yeh and keheh. Needs native-speaker review.",
+  "count": 383,
+  "recordsKey": "names",
+  "pageSize": 25,
   "pages": [
     {
       "url": "./api/data/page-001.json",
-      "count": 4
+      "count": 25
     },
     {
       "url": "./api/data/page-002.json",
-      "count": 4
+      "count": 25
     },
     {
       "url": "./api/data/page-003.json",
-      "count": 4
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-004.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-005.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-006.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-007.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-008.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-009.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-010.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-011.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-012.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-013.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-014.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-015.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-016.json",
+      "count": 8
     }
   ]
 }

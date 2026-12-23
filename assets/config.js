@@ -4,33 +4,40 @@
  * مخزن، مسیر API و ظاهر پروژه تنظیم کنید.
  */
 window.DATASET_CONFIG = {
-  id: "project-name",
-  title: "نمونه مجموعه‌داده",
-  description: "این یک دیتاست آزمایشی است که برای نمایش امکانات قالب ساخته شده است. اطلاعات و رکوردها را با داده‌های واقعی پروژه خود جایگزین کنید.",
-  repository: "https://github.com/Laal-Community/dataset-template",
+  id: "names",
+  title: "نام‌های اشخاص",
+  description: "یک API عمومی و رایگان از نام‌های اشخاص با نوشتن دری، پشتو و لاتین، همراه با نوع نام، جنس، شکل‌های دیگر لاتین و منبع هر مورد",
+  repository: "https://github.com/Laal-Community/dataset-names",
   publicBaseUrl: "https://laal-community.github.io",
   manifestUrl: "./api/manifest.json",
-  dataUrl: "./api/ProjectName",
-  recordsKey: "records",
-  pageSize: 4,
+  dataUrl: "./api/names",
+  recordsKey: "names",
+  pageSize: 25,
   locale: "fa",
   direction: "rtl",
   theme: {
-    background: "#f3eee5",
+    background: "#f9eef3",
     surface: "#ffffff",
-    ink: "#242821",
-    muted: "#77796f",
-    accent: "#713c42",
-    accentSoft: "#efe3e2",
-    line: "#ded5c8",
-    code: "#292522"
+    ink: "#2a1520",
+    muted: "#7c6470",
+    accent: "#b0306a",
+    accentSoft: "#f6dde8",
+    line: "#ead3dd",
+    code: "#26141d"
   },
   fields: {
     id: { label: "شناسه", visible: true },
-    name: { label: "نام", visible: true },
-    category: { label: "دسته‌بندی", visible: true },
-    description: { label: "توضیحات", visible: true },
-    status: { label: "وضعیت", visible: true },
-    updatedAt: { label: "آخرین به‌روزرسانی", visible: true }
+    dari: { label: "دری", visible: true },
+    pashto: { label: "پښتو", visible: true },
+    latin: { label: "لاتین", visible: true },
+    latinVariants: { label: "شکل‌های دیگر لاتین", visible: true },
+    type: { label: "نوع (کد)", visible: false },
+    typeFa: { label: "نوع", visible: true },
+    gender: { label: "جنس (کد)", visible: false },
+    genderFa: { label: "جنس", visible: true },
+    attestations: { label: "شمار شاهد", visible: false },
+    status: { label: "وضعیت", visible: false },
+    sources: { label: "منابع", visible: false },
+    wikidata: { label: "نمونه در ویکی‌داده", visible: false }
   }
 };

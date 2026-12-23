@@ -1,10 +1,10 @@
-# Security Policy — ProjectName
+# Security Policy — Personal Names
 
-The security of ProjectName and its users is important to us.
+The security of Personal Names and its users is important to us.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in ProjectName, please report it responsibly.
+If you discover a security vulnerability in Personal Names, please report it responsibly.
 
 ### Preferred Reporting Method
 
@@ -43,6 +43,6 @@ However, response times, remediation timelines, and security updates are not gua
 
 Please allow the maintainers reasonable time to investigate and address reported vulnerabilities before publicly disclosing them.
 
-We appreciate responsible disclosure and the effort you make to protect ProjectName and its users.
+We appreciate responsible disclosure and the effort you make to protect Personal Names and its users.
 
-Thank you for helping keep ProjectName secure.
+Thank you for helping keep Personal Names secure.

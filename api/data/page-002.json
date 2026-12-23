@@ -1,34 +1,498 @@
 [
   {
-    "id": "PRJ-005",
-    "name": "راهنمای مهارت‌های دیجیتال",
-    "category": "آموزش",
-    "description": "مسیرهای یادگیری مهارت‌های پایه دیجیتال",
-    "status": "فعال",
-    "updatedAt": "2026-11-10"
+    "id": "nm-0026",
+    "dari": "اشرف",
+    "pashto": "اشرف",
+    "latin": "Ashraf",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 4,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q28027811",
+      "Q3535091",
+      "Q562502"
+    ]
   },
   {
-    "id": "PRJ-006",
-    "name": "فهرست ابزارهای آزاد",
-    "category": "فناوری",
-    "description": "ابزارهای متن‌باز و رایگان برای توسعه‌دهندگان",
-    "status": "فعال",
-    "updatedAt": "2026-11-08"
+    "id": "nm-0027",
+    "dari": "اعتمادی",
+    "pashto": "اعتمادي",
+    "latin": "Etemadi",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q742705"
+    ]
   },
   {
-    "id": "PRJ-007",
-    "name": "اطلاعات نمونه شهرها",
-    "category": "داده‌های عمومی",
-    "description": "چند رکورد ساختگی برای آزمایش قالب داده",
-    "status": "در حال توسعه",
-    "updatedAt": "2026-11-05"
+    "id": "nm-0028",
+    "dari": "اعظم",
+    "pashto": "اعظم",
+    "latin": "Azam",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q3303048",
+      "Q6564481"
+    ]
   },
   {
-    "id": "PRJ-008",
-    "name": "فرهنگ اصطلاحات محلی",
-    "category": "فرهنگ",
-    "description": "نمونه‌ای از اصطلاحات و توضیحات چندزبانه",
-    "status": "پیش‌نویس",
-    "updatedAt": "2026-11-02"
+    "id": "nm-0029",
+    "dari": "افضلی",
+    "pashto": "افضلي",
+    "latin": "Afzali",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q15633537"
+    ]
+  },
+  {
+    "id": "nm-0030",
+    "dari": "اکبر",
+    "pashto": "اکبر",
+    "latin": "Akbar",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 4,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q107587155",
+      "Q109551692",
+      "Q31069416"
+    ]
+  },
+  {
+    "id": "nm-0031",
+    "dari": "اکرم",
+    "pashto": "اکرم",
+    "latin": "Akram",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 5,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q17173496",
+      "Q4116632",
+      "Q420738"
+    ]
+  },
+  {
+    "id": "nm-0032",
+    "dari": "اکلیل",
+    "pashto": "اکلیل",
+    "latin": "Eklil",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q16204351"
+    ]
+  },
+  {
+    "id": "nm-0033",
+    "dari": "الفت",
+    "pashto": "الفت",
+    "latin": "Ulfat",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q3371568"
+    ]
+  },
+  {
+    "id": "nm-0034",
+    "dari": "امان‌الله",
+    "pashto": "امان‌الله",
+    "latin": "Amanullah",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q153620",
+      "Q60690570"
+    ]
+  },
+  {
+    "id": "nm-0035",
+    "dari": "امر‌الله",
+    "pashto": "امر‌الله",
+    "latin": "Amrullah",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q477828"
+    ]
+  },
+  {
+    "id": "nm-0036",
+    "dari": "امید",
+    "pashto": "امید",
+    "latin": "Omid",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 4,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q112210976",
+      "Q20972445",
+      "Q29886436"
+    ]
+  },
+  {
+    "id": "nm-0037",
+    "dari": "امیرزی",
+    "pashto": "اميرزی",
+    "latin": "Amirzai",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q3918425"
+    ]
+  },
+  {
+    "id": "nm-0038",
+    "dari": "امین",
+    "pashto": "امين",
+    "latin": "Amin",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 10,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q109637815",
+      "Q13080851",
+      "Q16908873"
+    ]
+  },
+  {
+    "id": "nm-0039",
+    "dari": "امینی",
+    "pashto": "امیني",
+    "latin": "Amini",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q127707212",
+      "Q131081298"
+    ]
+  },
+  {
+    "id": "nm-0040",
+    "dari": "انصاری",
+    "pashto": "انصاري",
+    "latin": "Ansari",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q558205"
+    ]
+  },
+  {
+    "id": "nm-0041",
+    "dari": "انور",
+    "pashto": "انور",
+    "latin": "Anwar",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 6,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q10331489",
+      "Q21620696",
+      "Q3270084"
+    ]
+  },
+  {
+    "id": "nm-0042",
+    "dari": "انوش",
+    "pashto": "انوش",
+    "latin": "Anosh",
+    "latinVariants": [
+      "Anoush"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q21872478",
+      "Q6399101"
+    ]
+  },
+  {
+    "id": "nm-0043",
+    "dari": "اولمیر",
+    "pashto": "اولمير",
+    "latin": "Awalmir",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q741113"
+    ]
+  },
+  {
+    "id": "nm-0044",
+    "dari": "ایاز",
+    "pashto": "ایاز",
+    "latin": "Ayaz",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q96013661"
+    ]
+  },
+  {
+    "id": "nm-0045",
+    "dari": "ایبک",
+    "pashto": "ايبک",
+    "latin": "Aibak",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q311151"
+    ]
+  },
+  {
+    "id": "nm-0046",
+    "dari": "ایوبی",
+    "pashto": "ايوبي",
+    "latin": "Ayubi",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q111263774",
+      "Q54945990"
+    ]
+  },
+  {
+    "id": "nm-0047",
+    "dari": "بارکزی",
+    "pashto": "بارکزی",
+    "latin": "Barakzai",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 6,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q29886401",
+      "Q34376791",
+      "Q436254"
+    ]
+  },
+  {
+    "id": "nm-0048",
+    "dari": "باز",
+    "pashto": "باز",
+    "latin": "Baz",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q730798"
+    ]
+  },
+  {
+    "id": "nm-0049",
+    "dari": "بانو",
+    "pashto": "بانو",
+    "latin": "Banu",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q1638993"
+    ]
+  },
+  {
+    "id": "nm-0050",
+    "dari": "بایقرا",
+    "pashto": "بایقرا",
+    "latin": "Bayqarah",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q537570"
+    ]
   }
 ]

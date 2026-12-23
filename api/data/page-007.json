@@ -1,0 +1,512 @@
+[
+  {
+    "id": "nm-0151",
+    "dari": "رسول",
+    "pashto": "رسول",
+    "latin": "Rasul",
+    "latinVariants": [
+      "Rassoul"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 4,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q145180",
+      "Q6934102",
+      "Q7295322"
+    ]
+  },
+  {
+    "id": "nm-0152",
+    "dari": "رضوان",
+    "pashto": "رضوان",
+    "latin": "Rezwan",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q15622020"
+    ]
+  },
+  {
+    "id": "nm-0153",
+    "dari": "رفیع",
+    "pashto": "رفیع",
+    "latin": "Rafi",
+    "latinVariants": [
+      "Rafie"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q110213615",
+      "Q25657061",
+      "Q4308874"
+    ]
+  },
+  {
+    "id": "nm-0154",
+    "dari": "رمضان",
+    "pashto": "رمضان",
+    "latin": "Ramazan",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q203903",
+      "Q31069587"
+    ]
+  },
+  {
+    "id": "nm-0155",
+    "dari": "رنگین",
+    "pashto": "رنګين",
+    "latin": "Rangin",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q77348"
+    ]
+  },
+  {
+    "id": "nm-0156",
+    "dari": "رنگینه",
+    "pashto": "رنګينه",
+    "latin": "Rangina",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "female",
+    "genderFa": "دخترانه",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q108107510",
+      "Q18637795"
+    ]
+  },
+  {
+    "id": "nm-0157",
+    "dari": "روح‌الله",
+    "pashto": "روح‌الله",
+    "latin": "Roholla",
+    "latinVariants": [
+      "Rohallah",
+      "Rohullah"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q22005562",
+      "Q230854",
+      "Q4832686"
+    ]
+  },
+  {
+    "id": "nm-0158",
+    "dari": "روحانی",
+    "pashto": "روحاني",
+    "latin": "Rohani",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q2821428"
+    ]
+  },
+  {
+    "id": "nm-0159",
+    "dari": "روشان",
+    "pashto": "روشان",
+    "latin": "Roshan",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q56360660"
+    ]
+  },
+  {
+    "id": "nm-0160",
+    "dari": "رویا",
+    "pashto": "رویا",
+    "latin": "Roya",
+    "latinVariants": [
+      "Roia"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "female",
+    "genderFa": "دخترانه",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q16968664",
+      "Q64746823",
+      "Q7373553"
+    ]
+  },
+  {
+    "id": "nm-0161",
+    "dari": "زابلون",
+    "pashto": "زابلون",
+    "latin": "Zablon",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q169544"
+    ]
+  },
+  {
+    "id": "nm-0162",
+    "dari": "زاخیل",
+    "pashto": "زاخېل",
+    "latin": "Zakhil",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q2502647"
+    ]
+  },
+  {
+    "id": "nm-0163",
+    "dari": "زاخیلوال",
+    "pashto": "زاخېلوال",
+    "latin": "Zakhilwal",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q7089863"
+    ]
+  },
+  {
+    "id": "nm-0164",
+    "dari": "زازی",
+    "pashto": "ځاځی",
+    "latin": "Zazi",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q10594135"
+    ]
+  },
+  {
+    "id": "nm-0165",
+    "dari": "زدران",
+    "pashto": "ځدراڼ",
+    "latin": "Zadran",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q1636093",
+      "Q7121957"
+    ]
+  },
+  {
+    "id": "nm-0166",
+    "dari": "زلاند",
+    "pashto": "ځلاند",
+    "latin": "Zaland",
+    "latinVariants": [
+      "Zoland"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 5,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q1396681",
+      "Q14950033",
+      "Q380167"
+    ]
+  },
+  {
+    "id": "nm-0167",
+    "dari": "زلمی",
+    "pashto": "زلمی",
+    "latin": "Zalmai",
+    "latinVariants": [
+      "Zalmay"
+    ],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 3,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q145180",
+      "Q145193",
+      "Q8065519"
+    ]
+  },
+  {
+    "id": "nm-0168",
+    "dari": "زمانی",
+    "pashto": "زماني",
+    "latin": "Zamani",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q16968664",
+      "Q5975873"
+    ]
+  },
+  {
+    "id": "nm-0169",
+    "dari": "زیار",
+    "pashto": "زيار",
+    "latin": "Ziar",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q6933323"
+    ]
+  },
+  {
+    "id": "nm-0170",
+    "dari": "زینت",
+    "pashto": "زينت",
+    "latin": "Zeenat",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "female",
+    "genderFa": "دخترانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q8068465"
+    ]
+  },
+  {
+    "id": "nm-0171",
+    "dari": "سادات",
+    "pashto": "سادات",
+    "latin": "Sadat",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 11,
+    "status": "sourced",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q110677038",
+      "Q121840034",
+      "Q23731776"
+    ]
+  },
+  {
+    "id": "nm-0172",
+    "dari": "سالنگی",
+    "pashto": "سالنگي",
+    "latin": "Salangi",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q256336",
+      "Q6891868"
+    ]
+  },
+  {
+    "id": "nm-0173",
+    "dari": "سبحان",
+    "pashto": "سبحان",
+    "latin": "Sbhan",
+    "latinVariants": [],
+    "type": "given",
+    "typeFa": "نام",
+    "gender": "male",
+    "genderFa": "پسرانه",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q127707212"
+    ]
+  },
+  {
+    "id": "nm-0174",
+    "dari": "سپنتا",
+    "pashto": "سپنتا",
+    "latin": "Spanta",
+    "latinVariants": [],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 1,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q77348"
+    ]
+  },
+  {
+    "id": "nm-0175",
+    "dari": "سراج",
+    "pashto": "سراج",
+    "latin": "Saraj",
+    "latinVariants": [
+      "Seraj"
+    ],
+    "type": "family",
+    "typeFa": "تخلص یا نام خانوادگی",
+    "gender": "",
+    "genderFa": "",
+    "attestations": 2,
+    "status": "needs-review",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidata": [
+      "Q108444133",
+      "Q67904991"
+    ]
+  }
+]
