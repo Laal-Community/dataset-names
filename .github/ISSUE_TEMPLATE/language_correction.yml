@@ -1,0 +1,129 @@
+name: Language Correction
+description: Report spelling, grammar, translation, or wording issues in Dari or Pashto.
+title: "[Language]: "
+labels: ["language", "documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Language Correction
+
+        Thank you for helping us improve the language quality of Laal Community projects!
+
+        Please use this template to report spelling, grammar, translation, or wording issues in Dari or Pashto.
+
+        ---
+
+        ## اصلاح زبانی
+
+        از اینکه برای بهبود کیفیت زبانی پروژه‌های دری کامیونتی همکاری می‌کنید، سپاسگزاریم!
+
+        لطفاً از این قالب برای گزارش اشتباهات املایی، دستوری، ترجمه یا جمله‌بندی در زبان دری یا پشتو استفاده کنید.
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language / زبان
+      description: Which language contains the issue?
+      options:
+        - Dari / دری
+        - Pashto / پښتو
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type / نوع مشکل
+      description: What kind of language issue did you find?
+      options:
+        - Spelling / اشتباه املایی
+        - Grammar / اشتباه دستوری
+        - Translation / اشتباه ترجمه
+        - Wording / جمله‌بندی نادرست
+        - Terminology / اصطلاحات نادرست
+        - RTL or Text Formatting / مشکل در راست‌چین یا قالب‌بندی متن
+        - Other / سایر موارد
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Location of the Issue / محل اشتباه
+      description: |
+        Specify the exact file, page, section, or URL where the issue appears.
+        محل دقیق اشتباه را مشخص کنید؛ مانند نام فایل، بخش، صفحه یا لینک.
+      placeholder: "README.md > Usage section"
+    validations:
+      required: true
+
+  - type: textarea
+    id: incorrect_text
+    attributes:
+      label: Incorrect Text / متن اشتباه
+      description: |
+        Copy and paste the exact text that contains the issue.
+        متن دقیق و اشتباهی را که پیدا کرده‌اید، اینجا بنویسید.
+      placeholder: "Paste the incorrect text here / متن اشتباه را اینجا بنویسید..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggested_correction
+    attributes:
+      label: Suggested Correction / اصلاح پیشنهادی
+      description: |
+        Provide your suggested corrected version.
+        نسخه درست و پیشنهادی خود را بنویسید.
+      placeholder: "Write the corrected text here / متن اصلاح‌شده را اینجا بنویسید..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Explanation / توضیحات
+      description: |
+        Explain why the original text is incorrect and why your suggestion is better.
+        توضیح دهید که چرا متن اصلی اشتباه است و چرا پیشنهاد شما مناسب‌تر است.
+      placeholder: "Explain the issue / دلیل اشتباه و اصلاح پیشنهادی خود را توضیح دهید..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: dialect
+    attributes:
+      label: Language Variety / گونه زبانی
+      description: |
+        Which language variety or writing standard does your correction follow?
+        اصلاح پیشنهادی شما بر اساس کدام گونه یا معیار زبانی است؟
+      options:
+        - Standard Afghan Dari / دری معیار افغانستان
+        - Standard Afghan Pashto / پښتو معیار افغانستان
+        - Commonly Used / کاربرد رایج
+        - Other / سایر موارد
+        - Not Sure / مطمئن نیستم
+    validations:
+      required: false
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References (Optional) / منابع (اختیاری)
+      description: |
+        If possible, provide a dictionary, reference, or reliable source supporting your correction.
+        در صورت امکان، لینک فرهنگ لغت، منبع معتبر یا مرجع زبانی مرتبط را ارائه کنید.
+      placeholder: "https://..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation / تأیید
+      options:
+        - label: I have checked that this issue has not already been reported.
+          required: true
+        - label: مطمئن هستم که این اشتباه قبلاً گزارش نشده است.
+          required: true

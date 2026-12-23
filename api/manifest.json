@@ -1,0 +1,24 @@
+{
+  "id": "project-name",
+  "title": "نمونه مجموعه‌داده",
+  "description": "داده‌های ساختگی برای نمایش و آزمایش قالب عمومی دیتاست.",
+  "updatedAt": "2026-12-10",
+  "sourceNote": "اطلاعات نمایشی و آزمایشی؛ برای استفاده واقعی با داده‌های پروژه جایگزین شود.",
+  "count": 12,
+  "recordsKey": "records",
+  "pageSize": 4,
+  "pages": [
+    {
+      "url": "./api/data/page-001.json",
+      "count": 4
+    },
+    {
+      "url": "./api/data/page-002.json",
+      "count": 4
+    },
+    {
+      "url": "./api/data/page-003.json",
+      "count": 4
+    }
+  ]
+}

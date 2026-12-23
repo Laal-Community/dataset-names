@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="مجموعه‌داده‌های لعل کامیونیتی">
+  <meta name="theme-color" content="#f3eee5">
+  <title>نمونه مجموعه‌داده — Laal Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <nav class="topbar">
+      <a class="brand" href="https://github.com/Laal-Community" aria-label="Laal Community"><img class="brand-logo" src="./assets/logo.webp" alt="لوگوی لعل کامیونیتی"><span>LAAL COMMUNITY <small>OPEN DATA</small></span></a>
+      <a class="github-link" id="repoLink" href="https://github.com/Laal-Community">مشاهده مخزن <span>↗</span></a>
+    </nav>
+
+    <header class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> DATASET <span id="datasetId">—</span></div>
+      <h1 id="datasetTitle">در حال بارگذاری…</h1>
+      <p id="datasetDescription" class="intro"></p>
+      <div class="meta-row">
+        <span id="updatedAt">آخرین به‌روزرسانی: —</span>
+        <span id="recordCount">— رکورد</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel api-panel">
+        <div class="section-heading"><div><span class="kicker">01 / API ACCESS</span><h2>دسترسی مستقیم به داده‌ها</h2></div><span class="method">PUBLIC DATA API</span></div>
+        <div class="api-url"><code id="apiUrl">—</code><button class="button button-dark" data-copy="apiUrl">کاپی لینک</button></div>
+        <div class="inline-links">
+          <a id="jsonLink" href="./api/ProjectName">دریافت مستقیم داده‌ها</a>
+          <a href="#documentation">راهنمای استفاده</a>
+        </div>
+        <p class="muted small">این API کاملاً ایستا است؛ بدون کلید API، سرور اختصاصی یا محدودیت درخواست سمت بک‌اند.</p>
+      </section>
+
+      <section class="panel">
+        <div class="section-heading"><div><span class="kicker">02 / EXPLORE & EXPORT</span><h2>کاوش و دریافت اطلاعات</h2></div><span class="muted small" id="shownCount">—</span></div>
+        <div class="toolbar">
+          <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="جستجو در اطلاعات…" autocomplete="off"></label>
+          <button class="button button-outline" id="fieldsToggle">تنظیم فیلدها</button>
+          <button class="button button-accent" id="downloadButton">دریافت اطلاعات ↓</button>
+        </div>
+        <div class="field-panel hidden" id="fieldPanel">
+          <div class="field-panel-head"><strong>فیلدهای خروجی</strong><span class="muted small">فیلدها را حذف یا نام نمایشی‌شان را تغییر دهید.</span></div>
+          <div id="fieldControls" class="field-controls"></div>
+          <div class="field-actions"><button class="button button-outline" id="resetFields">بازنشانی</button><button class="button button-dark" id="applyFields">اعمال تغییرات</button></div>
+        </div>
+        <div class="table-wrap">
+          <table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table>
+          <div id="emptyState" class="empty hidden">موردی مطابق جستجوی شما پیدا نشد.</div>
+        </div>
+        <div class="table-footer"><span id="tableSummary">—</span><span id="pageInfo">—</span></div>
+        <div class="pagination" id="pagination">
+          <button class="button button-outline" id="prevPage" disabled>صفحه قبلی</button>
+          <span id="pageNumber">۱</span>
+          <button class="button button-outline" id="nextPage" disabled>صفحه بعدی</button>
+        </div>
+        <div class="modal-overlay hidden" id="exportPanel" role="presentation">
+          <section class="export-modal" role="dialog" aria-modal="true" aria-labelledby="exportTitle">
+            <button class="modal-close" id="closeExport" type="button" aria-label="بستن">×</button>
+            <span class="modal-kicker">DATA EXPORT</span>
+            <h3 id="exportTitle">دریافت اطلاعات</h3>
+            <p>فرمت فایل را انتخاب کنید. تمام رکوردهای دیتاست با فیلدهای انتخاب‌شده دریافت می‌شوند.</p>
+            <label class="format-label" for="exportFormat">فرمت فایل</label>
+            <select id="exportFormat" aria-label="فرمت خروجی">
+              <option value="json">JSON</option>
+              <option value="csv">CSV</option>
+              <option value="tsv">TSV</option>
+            </select>
+            <div class="modal-actions">
+              <button class="button button-outline" id="cancelExport" type="button">انصراف</button>
+              <button class="button button-dark" id="confirmExport" type="button">ذخیره فایل</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+
+      <section class="panel" id="documentation">
+        <div class="section-heading"><div><span class="kicker">03 / DOCUMENTATION</span><h2>راهنمای برنامه‌نویسان</h2></div></div>
+        <div class="language-picker">
+          <span class="language-label">زبان برنامه‌نویسی</span>
+          <div class="custom-select" id="languageSelect">
+            <button class="select-trigger" id="languageTrigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+              <span class="language-current"><span class="language-icon" id="languageIcon">JS</span><span id="languageName">JavaScript</span></span>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="select-menu hidden" id="languageMenu" role="listbox" aria-label="انتخاب زبان برنامه‌نویسی">
+              <button type="button" class="select-option active" role="option" aria-selected="true" data-lang="javascript"><span class="language-icon">JS</span> JavaScript <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="typescript"><span class="language-icon">TS</span> TypeScript <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="python"><span class="language-icon">Py</span> Python <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="php"><span class="language-icon">PHP</span> PHP <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="java"><span class="language-icon">Java</span> Java <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="csharp"><span class="language-icon">C#</span> C# <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="go"><span class="language-icon">Go</span> Go <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="ruby"><span class="language-icon">Rb</span> Ruby <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="curl"><span class="language-icon">$</span> cURL <span class="option-check">✓</span></button>
+            </div>
+          </div>
+        </div>
+        <pre class="code-block"><code id="codeExample"></code></pre>
+        <div class="code-footer"><span>نمونه درخواست به API عمومی</span><button class="button button-outline copy-code" id="copyCode">کاپی کد</button></div>
+      </section>
+
+      <section class="star-cta" aria-label="حمایت از پروژه">
+        <div class="star-symbol" aria-hidden="true">★</div>
+        <div class="star-copy"><strong>این قالب برات کاربردی بود؟</strong><span>با یک ستاره از توسعه ابزارهای لعل کامیونیتی حمایت کن.</span></div>
+        <a class="button star-button" href="https://github.com/Laal-Community/dataset-template" target="_blank" rel="noopener">⭐ ستاره در گیت‌هاب</a>
+      </section>
+    </main>
+    <footer><span>© Laal Community · Open Data for Afghanistan</span><a id="sourceLink" href="https://github.com/Laal-Community">منبع و مشارکت</a></footer>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="./assets/config.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
