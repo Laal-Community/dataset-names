@@ -41,3 +41,45 @@ window.DATASET_CONFIG = {
     wikidata: { label: "نمونه در ویکی‌داده", visible: false }
   }
 };
+
+/* Page text in Pashto and English; Dari is the text above. Used by the language switch. */
+window.DATASET_CONFIG.i18n = {
+  "ps": {
+    "title": "د خلکو نومونه",
+    "description": "د خلکو د نومونو عام او وړیا API په دري، پښتو او لاتیني لیکدود، د نوم د ډول، جنس، نورو لاتیني بڼو او د هر مورد د سرچینې سره.",
+    "fields": {
+      "id": "پېژند",
+      "dari": "دري",
+      "pashto": "پښتو",
+      "latin": "لاتیني",
+      "latinVariants": "نورې لاتیني بڼې",
+      "type": "ډول (کوډ)",
+      "typeFa": "ډول",
+      "gender": "جنس (کوډ)",
+      "genderFa": "جنس",
+      "attestations": "د شاهدانو شمېر",
+      "status": "حالت",
+      "sources": "سرچینې",
+      "wikidata": "په ویکي‌ډېټا کې بېلګه"
+    }
+  },
+  "en": {
+    "title": "Personal Names",
+    "description": "A free public API of personal names written in Dari, Pashto and Latin script, with name type, gender, other Latin spellings and a source for every entry.",
+    "fields": {
+      "id": "ID",
+      "dari": "Dari",
+      "pashto": "Pashto",
+      "latin": "Latin",
+      "latinVariants": "Other Latin spellings",
+      "type": "Type (code)",
+      "typeFa": "Type",
+      "gender": "Gender (code)",
+      "genderFa": "Gender",
+      "attestations": "Attestations",
+      "status": "Status",
+      "sources": "Sources",
+      "wikidata": "Wikidata example"
+    }
+  }
+};

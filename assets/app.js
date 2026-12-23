@@ -1,6 +1,9 @@
 (() => {
   "use strict";
   const cfg = window.DATASET_CONFIG;
+  const I18N = window.LAAL_I18N;
+  const t = I18N.t, num = I18N.num;
+  const localized = key => cfg.i18n?.[I18N.lang]?.[key] || cfg[key];
   const $ = (id) => document.getElementById(id);
   const state = { manifest:null, records:[], fields:[], page:1, query:"", activeLang:"javascript", loading:false };
   const baseUrl = new URL("./", location.href).href;
@@ -52,14 +55,15 @@ puts data["${cfg.recordsKey}"]`,
   const getPath = (obj, path) => path.split(".").reduce((v,k) => v == null ? "" : v[k], obj);
   const display = (value) => value == null ? "—" : typeof value === "object" ? Object.values(value).join(" / ") : String(value);
   const escapeHtml = (v) => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const labelFor = key => cfg.fields?.[key]?.label || key;
+  const labelFor = key => cfg.i18n?.[I18N.lang]?.fields?.[key] || cfg.fields?.[key]?.label || key;
+  const fieldLabel = path => { const [key,sub]=path.split("."); return sub ? `${labelFor(key)} (${sub})` : labelFor(key); };
   const notify = msg => {
     $("toast").textContent=msg; $("toast").classList.add("show");
     setTimeout(()=>$("toast").classList.remove("show"),1800);
   };
   const copyText = async value => {
-    try { await navigator.clipboard.writeText(value); notify("کاپی شد"); }
-    catch { notify("کاپی خودکار در این مرورگر ممکن نیست"); }
+    try { await navigator.clipboard.writeText(value); notify(t("کاپی شد")); }
+    catch { notify(t("کاپی خودکار در این مرورگر ممکن نیست")); }
   };
   const currentPageRows = () => {
     const q=state.query.trim().toLocaleLowerCase();
@@ -71,20 +75,20 @@ puts data["${cfg.recordsKey}"]`,
     $("tableHead").innerHTML=`<tr>${fields.map(f=>`<th>${escapeHtml(f.label)}</th>`).join("")}</tr>`;
     $("tableBody").innerHTML=rows.map(row=>`<tr>${fields.map(f=>`<td>${escapeHtml(display(getPath(row,f.key)))}</td>`).join("")}</tr>`).join("");
     $("emptyState").classList.toggle("hidden",rows.length!==0);
-    $("shownCount").textContent=`${rows.length.toLocaleString("fa-IR")} نتیجه در صفحه فعلی`;
+    $("shownCount").textContent=t("{n} نتیجه در صفحه فعلی",{n:num(rows.length)});
     const total=state.manifest?.count||0, pages=state.manifest?.pages?.length||1;
-    $("tableSummary").textContent=`${rows.length.toLocaleString("fa-IR")} رکورد در این صفحه`;
-    $("pageInfo").textContent=`مجموع ${total.toLocaleString("fa-IR")} رکورد`;
-    $("pageNumber").textContent=`${state.page.toLocaleString("fa-IR")} از ${pages.toLocaleString("fa-IR")}`;
+    $("tableSummary").textContent=t("{n} رکورد در این صفحه",{n:num(rows.length)});
+    $("pageInfo").textContent=t("مجموع {n} رکورد",{n:num(total)});
+    $("pageNumber").textContent=t("{a} از {b}",{a:num(state.page),b:num(pages)});
     $("prevPage").disabled=state.page<=1 || state.loading;
     $("nextPage").disabled=state.page>=pages || state.loading;
   };
   const renderFieldControls = () => {
-    $("fieldControls").innerHTML=state.fields.map((f,i)=>`<label class="field-option"><input type="checkbox" data-field="${i}" ${f.visible?"checked":""}><span>${escapeHtml(f.key)}</span><input type="text" data-label="${i}" aria-label="نام نمایشی" value="${escapeHtml(f.label)}"></label>`).join("");
+    $("fieldControls").innerHTML=state.fields.map((f,i)=>`<label class="field-option"><input type="checkbox" data-field="${i}" ${f.visible?"checked":""}><span>${escapeHtml(f.key)}</span><input type="text" data-label="${i}" aria-label="${escapeHtml(t("نام نمایشی"))}" value="${escapeHtml(f.label)}"></label>`).join("");
   };
   const download = async format => {
     const button=$("confirmExport");
-    button.disabled=true;button.textContent="در حال آماده‌سازی…";
+    button.disabled=true;button.textContent=t("در حال آماده‌سازی…");
     try {
       const pages=state.manifest.pages||[];
       const allRecords=[];
@@ -119,11 +123,11 @@ puts data["${cfg.recordsKey}"]`,
       const blob=new Blob([content],{type:mime}),url=URL.createObjectURL(blob),a=document.createElement("a");
       a.href=url;a.download=`${cfg.id}.${ext}`;a.click();URL.revokeObjectURL(url);
       $("exportPanel").classList.add("hidden");
-      notify(`${rows.length.toLocaleString("fa-IR")} رکورد دریافت شد`);
+      notify(t("{n} رکورد دریافت شد",{n:num(rows.length)}));
     } catch(error) {
-      console.error(error);notify("ساخت فایل ناموفق بود");
+      console.error(error);notify(t("ساخت فایل ناموفق بود"));
     } finally {
-      button.disabled=false;button.textContent="ذخیره فایل";
+      button.disabled=false;button.textContent=t("ذخیره فایل");
     }
   };
   const loadPage = async page => {
@@ -137,7 +141,7 @@ puts data["${cfg.recordsKey}"]`,
       state.records=Array.isArray(data)?data:(data[cfg.recordsKey]||[]);
       state.loading=false;renderTable();
     }catch(error){
-      state.loading=false;notify("بارگذاری این صفحه ناموفق بود");console.error(error);renderTable();
+      state.loading=false;notify(t("بارگذاری این صفحه ناموفق بود"));console.error(error);renderTable();
     }
   };
   const languageNames = { javascript: ["JavaScript", "JS"], typescript: ["TypeScript", "TS"], python: ["Python", "Py"], php: ["PHP", "PHP"], java: ["Java", "Java"], csharp: ["C#", "C#"], go: ["Go", "Go"], ruby: ["Ruby", "Rb"], curl: ["cURL", "$ "] };
@@ -155,18 +159,32 @@ puts data["${cfg.recordsKey}"]`,
     $("languageTrigger").setAttribute("aria-expanded","false");
     $("languageMenu").classList.add("hidden");
   };
+  const applyMeta = () => {
+    $("datasetTitle").textContent=localized("title");
+    document.title=`${localized("title")} — Laal Community`;
+    $("datasetDescription").textContent=localized("description");
+  };
+  const applyCounts = () => {
+    if(!state.manifest)return;
+    $("updatedAt").textContent=t("به‌روزرسانی: {d}",{d:state.manifest.updatedAt||t("نامشخص")});
+    $("recordCount").textContent=t("{n} رکورد",{n:num(state.manifest.count)});
+  };
+  document.addEventListener("laal:lang",()=>{
+    applyMeta();applyCounts();
+    state.fields.forEach(f=>{f.label=fieldLabel(f.key);});
+    if(state.manifest){renderFieldControls();renderTable();}
+    if(!$("confirmExport").disabled)$("confirmExport").textContent=t("ذخیره فایل");
+  });
   const load = async () => {
-    document.documentElement.lang=cfg.locale||"fa";document.documentElement.dir=cfg.direction||"rtl";
     Object.entries(cfg.theme||{}).forEach(([k,v])=>document.documentElement.style.setProperty("--"+({"background":"bg","accentSoft":"accent-soft","line":"line","surface":"surface","ink":"ink","muted":"muted","accent":"accent","code":"code"}[k]||k),v));
-    $("datasetId").textContent=cfg.id.toUpperCase();$("datasetTitle").textContent=cfg.title;
-    document.title=`${cfg.title} — Laal Community`;
-    $("datasetDescription").textContent=cfg.description;$("repoLink").href=cfg.repository;$("sourceLink").href=cfg.repository;
+    $("datasetId").textContent=cfg.id.toUpperCase();
+    applyMeta();
+    $("repoLink").href=cfg.repository;$("sourceLink").href=cfg.repository;
     $("apiUrl").textContent=apiUrl;$("jsonLink").href=apiUrl;
     const response=await fetch(cfg.manifestUrl);
     if(!response.ok)throw new Error("Could not load dataset manifest");
     state.manifest=await response.json();
-    $("updatedAt").textContent="به‌روزرسانی: "+(state.manifest.updatedAt||"نامشخص");
-    $("recordCount").textContent=(state.manifest.count||0).toLocaleString("fa-IR")+" رکورد";
+    applyCounts();
     // Use field definitions from config. A single record is fetched only when its page is requested.
     const firstPage=state.manifest.pages?.[0];
     if(!firstPage)throw new Error("No data pages configured");
@@ -175,7 +193,7 @@ puts data["${cfg.recordsKey}"]`,
     const firstRecord=Array.isArray(firstData)?firstData[0]:(firstData[cfg.recordsKey]||[])[0];
     state.fields=Object.keys(firstRecord||{}).flatMap(key=>{
       const value=firstRecord[key];
-      if(value&&typeof value==="object"&&!Array.isArray(value))return Object.keys(value).map(sub=>({key:`${key}.${sub}`,label:`${labelFor(key)} (${sub})`,visible:cfg.fields?.[key]?.visible!==false}));
+      if(value&&typeof value==="object"&&!Array.isArray(value))return Object.keys(value).map(sub=>({key:`${key}.${sub}`,label:fieldLabel(`${key}.${sub}`),visible:cfg.fields?.[key]?.visible!==false}));
       return [{key,label:labelFor(key),visible:cfg.fields?.[key]?.visible!==false}];
     });
     renderFieldControls();
@@ -185,10 +203,10 @@ puts data["${cfg.recordsKey}"]`,
   };
   $("searchInput").addEventListener("input",e=>{state.query=e.target.value;renderTable();});
   $("fieldsToggle").addEventListener("click",()=>$("fieldPanel").classList.toggle("hidden"));
-  $("resetFields").addEventListener("click",()=>{state.fields.forEach(f=>{f.label=labelFor(f.key.split(".")[0]);f.visible=cfg.fields?.[f.key.split(".")[0]]?.visible!==false;});renderFieldControls();});
+  $("resetFields").addEventListener("click",()=>{state.fields.forEach(f=>{f.label=fieldLabel(f.key);f.visible=cfg.fields?.[f.key.split(".")[0]]?.visible!==false;});renderFieldControls();});
   $("applyFields").addEventListener("click",()=>{
     state.fields.forEach((f,i)=>{f.visible=document.querySelector(`[data-field="${i}"]`).checked;f.label=document.querySelector(`[data-label="${i}"]`).value.trim()||f.key;});
-    renderTable();$("fieldPanel").classList.add("hidden");notify("تغییرات فیلدها اعمال شد");
+    renderTable();$("fieldPanel").classList.add("hidden");notify(t("تغییرات فیلدها اعمال شد"));
   });
   const exportModal=$("exportPanel");
   const closeExport=()=>exportModal.classList.add("hidden");
@@ -221,5 +239,6 @@ puts data["${cfg.recordsKey}"]`,
   });
   document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",()=>copyText($(b.dataset.copy).textContent)));
   $("copyCode").addEventListener("click",()=>copyText($("codeExample").textContent));
-  load().catch(err=>{console.error(err);$("datasetTitle").textContent="بارگذاری دیتاست ناموفق بود";$("datasetDescription").textContent="آدرس فایل داده و تنظیمات config.js را بررسی کنید.";});
+  I18N.init();
+  load().catch(err=>{console.error(err);$("datasetTitle").textContent=t("بارگذاری دیتاست ناموفق بود");$("datasetDescription").textContent=t("آدرس فایل داده و تنظیمات config.js را بررسی کنید.");});
 })();

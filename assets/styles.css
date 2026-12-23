@@ -72,3 +72,15 @@ tbody tr:hover{background:#fcf4f7}
 .star-button{background:#4a2238;color:#fff;white-space:nowrap;text-decoration:none;font-family:Vazirmatn,sans-serif}
 .star-button:hover{background:#6b3352}
 @media(max-width:650px){.language-picker{max-width:none;align-items:stretch;flex-direction:column;gap:6px}.custom-select{width:100%}.star-cta{align-items:flex-start;flex-wrap:wrap;padding:15px}.star-copy{min-width:calc(100% - 60px)}.star-button{width:100%;text-align:center}.brand-logo{width:34px;height:34px}}
+
+/* Interface language switch (Dari, Pashto, English) */
+.top-actions{display:flex;align-items:center;gap:14px}
+.lang-switch{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.lang-switch button{border:0;background:transparent;color:var(--muted);font:600 11px Vazirmatn,Arial,sans-serif;padding:5px 10px;cursor:pointer;line-height:1.6}
+.lang-switch button+button{border-inline-start:1px solid var(--line)}
+.lang-switch button:hover{color:var(--ink)}
+.lang-switch button.active{background:var(--accent);color:#fff}
+[dir=ltr] th,[dir=ltr] td,[dir=ltr] .download-card{text-align:left}
+[dir=ltr] .modal-close{left:auto;right:13px}
+[dir=ltr] .copy-code{margin-right:0;margin-left:auto}
+@media(max-width:480px){.github-link{display:none}.lang-switch button{padding:5px 8px}}
